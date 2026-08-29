@@ -1,0 +1,79 @@
+2026-08-29T20:21:14.232+05:30  INFO 7696 --- [EcoCheck2026] [main] l.i.c.E.EcoCheck2026Application          : Starting EcoCheck2026Application using Java 26.0.1 with PID 7696 (C:\Users\Sineth\Desktop\spring\EcoCheck-2026-main\target\classes started by Sineth in C:\Users\Sineth\Desktop\spring\EcoCheck-2026-main)
+2026-08-29T20:21:14.246+05:30  INFO 7696 --- [EcoCheck2026] [main] l.i.c.E.EcoCheck2026Application          : The following 1 profile is active: "dev"
+2026-08-29T20:21:15.777+05:30  INFO 7696 --- [EcoCheck2026] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-29T20:21:15.927+05:30  INFO 7696 --- [EcoCheck2026] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 125 ms. Found 4 JPA repository interfaces.
+2026-08-29T20:21:17.666+05:30  INFO 7696 --- [EcoCheck2026] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-08-29T20:21:17.694+05:30  INFO 7696 --- [EcoCheck2026] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-29T20:21:17.695+05:30  INFO 7696 --- [EcoCheck2026] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-29T20:21:17.812+05:30  INFO 7696 --- [EcoCheck2026] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3365 ms
+2026-08-29T20:21:18.346+05:30  INFO 7696 --- [EcoCheck2026] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-29T20:21:18.484+05:30  INFO 7696 --- [EcoCheck2026] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-08-29T20:21:19.715+05:30  INFO 7696 --- [EcoCheck2026] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-29T20:21:19.793+05:30  INFO 7696 --- [EcoCheck2026] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-29T20:21:22.148+05:30  INFO 7696 --- [EcoCheck2026] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2270f58d
+2026-08-29T20:21:22.154+05:30  INFO 7696 --- [EcoCheck2026] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-29T20:21:22.403+05:30  WARN 7696 --- [EcoCheck2026] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-29T20:21:22.518+05:30  INFO 7696 --- [EcoCheck2026] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ecocheckcmjd2026?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.8
+	Default catalog/schema: ecocheckcmjd2026/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-08-29T20:21:26.977+05:30  INFO 7696 --- [EcoCheck2026] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-29T20:21:27.182+05:30  INFO 7696 --- [EcoCheck2026] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-29T20:21:27.371+05:30  INFO 7696 --- [EcoCheck2026] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-29T20:21:28.225+05:30  INFO 7696 --- [EcoCheck2026] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailServiceIMPL
+2026-08-29T20:21:28.527+05:30  WARN 7696 --- [EcoCheck2026] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-29T20:21:29.894+05:30  INFO 7696 --- [EcoCheck2026] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/ecocheck'
+2026-08-29T20:21:29.907+05:30  INFO 7696 --- [EcoCheck2026] [main] l.i.c.E.EcoCheck2026Application          : Started EcoCheck2026Application in 16.919 seconds (process running for 28.576)
+2026-08-29T20:22:18.103+05:30  INFO 7696 --- [EcoCheck2026] [http-nio-8080-exec-1] o.a.c.c.C.[.[localhost].[/ecocheck]      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-29T20:22:18.104+05:30  INFO 7696 --- [EcoCheck2026] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-29T20:22:18.107+05:30  INFO 7696 --- [EcoCheck2026] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-08-29T20:43:42.113+05:30  INFO 7696 --- [EcoCheck2026] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-29T20:43:43.418+05:30  INFO 7696 --- [EcoCheck2026] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-08-29T20:43:43.823+05:30  INFO 7696 --- [EcoCheck2026] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-29T20:43:44.138+05:30  INFO 7696 --- [EcoCheck2026] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-29T20:43:44.451+05:30  INFO 7696 --- [EcoCheck2026] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-08-29T20:44:19.098+05:30  INFO 2252 --- [EcoCheck2026] [main] l.i.c.E.EcoCheck2026Application          : Starting EcoCheck2026Application using Java 26.0.1 with PID 2252 (C:\Users\Sineth\Desktop\spring\EcoCheck-2026-main\target\classes started by Sineth in C:\Users\Sineth\Desktop\spring\EcoCheck-2026-main)
+2026-08-29T20:44:19.337+05:30  INFO 2252 --- [EcoCheck2026] [main] l.i.c.E.EcoCheck2026Application          : The following 1 profile is active: "dev"
+2026-08-29T20:44:22.284+05:30  INFO 2252 --- [EcoCheck2026] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-29T20:44:22.538+05:30  INFO 2252 --- [EcoCheck2026] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 219 ms. Found 4 JPA repository interfaces.
+2026-08-29T20:44:25.925+05:30  INFO 2252 --- [EcoCheck2026] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-08-29T20:44:25.969+05:30  INFO 2252 --- [EcoCheck2026] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-29T20:44:25.970+05:30  INFO 2252 --- [EcoCheck2026] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-29T20:44:26.158+05:30  INFO 2252 --- [EcoCheck2026] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6056 ms
+2026-08-29T20:44:26.860+05:30  INFO 2252 --- [EcoCheck2026] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-08-29T20:44:27.085+05:30  INFO 2252 --- [EcoCheck2026] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-08-29T20:44:28.811+05:30  INFO 2252 --- [EcoCheck2026] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-29T20:44:28.934+05:30  INFO 2252 --- [EcoCheck2026] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-29T20:44:30.113+05:30  INFO 2252 --- [EcoCheck2026] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@66b90ab3
+2026-08-29T20:44:30.119+05:30  INFO 2252 --- [EcoCheck2026] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-29T20:44:30.332+05:30  WARN 2252 --- [EcoCheck2026] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-29T20:44:30.410+05:30  INFO 2252 --- [EcoCheck2026] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ecocheckcmjd2026?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.8
+	Default catalog/schema: ecocheckcmjd2026/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-08-29T20:44:33.713+05:30  INFO 2252 --- [EcoCheck2026] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-29T20:44:34.006+05:30  INFO 2252 --- [EcoCheck2026] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-29T20:44:34.201+05:30  INFO 2252 --- [EcoCheck2026] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-08-29T20:44:35.280+05:30  INFO 2252 --- [EcoCheck2026] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailServiceIMPL
+2026-08-29T20:44:35.523+05:30  WARN 2252 --- [EcoCheck2026] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-29T20:44:37.224+05:30  INFO 2252 --- [EcoCheck2026] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/ecocheck'
+2026-08-29T20:44:37.239+05:30  INFO 2252 --- [EcoCheck2026] [main] l.i.c.E.EcoCheck2026Application          : Started EcoCheck2026Application in 24.027 seconds (process running for 28.526)
+2026-08-29T20:45:19.027+05:30  INFO 2252 --- [EcoCheck2026] [http-nio-8080-exec-1] o.a.c.c.C.[.[localhost].[/ecocheck]      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-29T20:45:19.031+05:30  INFO 2252 --- [EcoCheck2026] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-29T20:45:19.048+05:30  INFO 2252 --- [EcoCheck2026] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 14 ms
